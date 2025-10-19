@@ -1,0 +1,25 @@
+<div class="col mb-5">   
+  <div class="card h-100 bg-danger">
+    <!--Card image-->
+    <div class="view overlay">
+      <img class="card-img-top" src="resources/{{imgTrbajador}}">  <!-- completar src con la foto del trabajador -->
+      <a href="#!">
+        <div class="mask rgba-white-slight"></div>
+      </a>
+    </div>
+    <!--Card content-->
+    <div class="card-body">
+      <!--Title-->
+      <h4 class="card-title"></h4>   <!-- Mostrar nombre del trabajador -->
+      <h4>{{nombreTrabajador}}</h4>                     <!-- Mostrar cargo del trabajador -->
+      <!--Text-->
+      <p class="card-text">Votos: {{votosTrabajador}}<!-- Mostrar votos del trabajador -->
+        <img (click)="like()" src="/resources/like.jpg">     <!-- Mostrar en src imagen like.jpg   y llamar a funcion like   con el id del trabajador -->
+        <img (click)="unlike()" src="resources/unlike.jpg">     <!-- Mostrar en src imagen unlike.jpg y llamar a funcion unlike con el id del trabajador -->
+      </p>
+    </div>
+    <div class="text-center">
+      <button (click)="borrar()" type="button" class="btn btn-danger">Borrar Trabajador</button> <!--llamar a funcion eliminar con el id del trabajador -->
+    </div>
+  </div>
+</div>
