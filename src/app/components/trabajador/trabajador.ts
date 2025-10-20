@@ -4,6 +4,7 @@ import { TrabajadorClass } from '../../models/trabajadorClass';
 @Component({
   selector: 'app-trabajador',
   imports: [],
+  host: { 'class': 'col mb-5' },
   templateUrl: './trabajador.html',
   styleUrl: './trabajador.scss'
 })

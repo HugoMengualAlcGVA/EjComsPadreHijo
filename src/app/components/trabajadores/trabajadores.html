@@ -1,8 +1,8 @@
 <!-- interpolar la variable titulo en el h3 -->
 <h3 align="center">{{titulo}} </h3><br>
-  <div class="">
+  <div class="row row-cols-1 row-cols-md-6 g-4">
   @for (t of trabajadores; track t.id) {  <!-- Definir @for, paso de datos a card-trabajador y recepción de eventos del hijo -->
     <app-trabajador [trabajador]="t" (borrarTrabajador)="borrar($event)" (likeTrabajador)="sumaVoto($event)" (unlikeTrabajador)="restaVoto($event)">           
     </app-trabajador>
   } 
-  </div>  
+  </div>
